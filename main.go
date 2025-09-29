@@ -6,7 +6,6 @@ func getUniq(s []int) []int {
 	seen := make(map[int]bool)
 	var result []int
 	for _, num := range s {
-		// если такого ещё не встречали, то выводим
 		if !seen[num] {
 			seen[num] = true
 			result = append(result, num)
@@ -15,7 +14,6 @@ func getUniq(s []int) []int {
 	return result
 }
 
-// теперь ищем пересечения
 func findIntersection(a, b []int) []int {
 	seenInA := make(map[int]bool)
 	for _, num := range a {
